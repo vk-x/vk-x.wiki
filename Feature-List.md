@@ -1,6 +1,6 @@
 ## Common
 
-- External links work directly without redirect via `away.php`
+- External links work directly without redirecting via `away.php`
 
 ## Messages and posts
 
