@@ -4,7 +4,7 @@
 
 ## Messages and posts
 
-- Darken background of unread and selected messages for better visibility
+- Darker background color of unread and selected messages for better visibility
 - No previews for pages when sending links in messages and posts
 
 ## Side menu
