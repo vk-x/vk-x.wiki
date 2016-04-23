@@ -14,3 +14,7 @@
 ## Friends
 
 - "People you might know" block is hidden
+
+## Photos
+
+- Remove the huge Like button on photos
