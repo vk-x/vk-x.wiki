@@ -10,6 +10,7 @@
 ## Side menu
 
 - Left menu is fixed on the page and doesn't scroll out of view
+- Current time under the menu
 
 ## Friends
 
