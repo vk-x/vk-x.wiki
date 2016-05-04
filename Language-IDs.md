@@ -1,81 +1,495 @@
-- **0** - Russian - Русский
-- **1** - Ukrainian - Українська
-- **2** - Belarusian (Tarashkevitsa) - Беларуская (тарашкевiца)
-- **3** - English - English
-- **4** - Spanish - Español
-- **5** - Finnish - Suomi
-- **6** - German - Deutsch
-- **7** - Italian - Italiano
-- **8** - Bulgarian - Български
-- **9** - Croatian - Hrvatski
-- **10** - Hungarian - Magyar
-- **11** - Serbian - Српски
-- **12** - Portuguese - Português
-- **14** - Greek - Ελληνικά
-- **15** - Polish - Polski
-- **16** - French - Français
-- **17** - Korean - 한국어
-- **18** - Chinese - 汉语
-- **19** - Lithuanian - Lietuvių
-- **20** - Japanese - 日本語
-- **21** - Czech - Čeština
-- **22** - Estonian - Eesti
-- **50** - Tatar - Татарча
-- **51** - Bashkir - Башҡортса
-- **52** - Chuvash - Чăвашла
-- **54** - Romanian - Română
-- **55** - Norwegian - Norsk
-- **56** - Latvian - Latviešu
-- **57** - Azerbaijani - Azərbaycan dili
-- **58** - Armenian - Հայերեն
-- **59** - Albanian - Shqip
-- **60** - Swedish - Svenska
-- **61** - Dutch - Nederlands
-- **62** - Turkmen - Türkmen
-- **63** - Georgian - ქართული
-- **64** - Danish - Dansk
-- **65** - Uzbek - O‘zbek
-- **66** - Moldavian - Moldovenească
-- **68** - Thai - ภาษาไทย
-- **69** - Indonesian - Bahasa Indonesia
-- **70** - Tajik - Тоҷикӣ
-- **71** - Slovenian - Slovenščina
-- **72** - Bosnian - Bosanski
-- **73** - Brazilian Portuguese - Português brasileiro
-- **74** - Persian - فارسی
-- **75** - Vietnamese - Tiếng Việt
-- **76** - Hindi - हिन्दी
-- **77** - Singhalese  - සිංහල
-- **78** - Bengali - বাংলা
-- **79** - Tagalog - Tagalog
-- **80** - Mongolian - Монгол
-- **81** - Burmese - ဗမာစာ
-- **82** - Turkish - Türkçe
-- **83** - Nepali - नेपाली
-- **85** - Urdu - اردو
-- **87** - Kirghiz - Кыргыз тили
-- **90** - Punjabi (western) - پنجابی
-- **91** - Ossetian - Ирон
-- **94** - Kannada - ಕನ್ನಡ
-- **95** - Swahili - Kiswahili
-- **97** - Kazakh - Қазақша
-- **98** - Arabic - العربية
-- **99** - Hebrew - עברית
-- **100** - imperial - Дореволюцiонный
-- **101** - Erzya - Эрзянь кель
-- **102** - Kabardian - Адыгэбзэ
-- **105** - Yakut - Саха тыла
-- **106** - Adyghe - Адыгабзэ
-- **107** - Udmurt - Удмурт
-- **108** - Mari - Марий йылме
-- **110** - Ingush - ГIалгIай мотт
-- **111** - Karachay-Balkar - Къарачай-малкъар тил
-- **114** - Belarusian - Беларуская
-- **118** - Lezgian - Лезги чІал
-- **119** - Taiwanese - 臺灣話
-- **121** - Abaza - Абаза Бызшва
-- **298** - Rusyn - Русиньскый
-- **344** - Tuva - Тыва дыл
-- **357** - Kalmyk-Oirat - Хальмг келн
-- **555** - Esperanto - Esperanto
-- **777** - Soviet - Советский
+<table>
+  <tr>
+    <th><abbr title="window.vk.lang">ID</abbr></th>
+    <th>Language</th>
+    <th>Self-name</th>
+    <th><a href="https://github.com/yahoo/intl-messageformat/tree/master/dist/locale-data">locale</a></th>
+  </tr>
+  <tr>
+    <td><b>0</b></td>
+    <td>Russian</td>
+    <td>Русский</td>
+    <td>ru</td>
+  </tr>
+  <tr>
+    <td><b>1</b></td>
+    <td>Ukrainian</td>
+    <td>Українська</td>
+    <td>uk</td>
+  </tr>
+  <tr>
+    <td><b>2</b></td>
+    <td>Belarusian (Tarashkevitsa)</td>
+    <td>Беларуская (тарашкевiца)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><b>3</b></td>
+    <td>English</td>
+    <td>English</td>
+    <td>en</td>
+  </tr>
+  <tr>
+    <td><b>4</b></td>
+    <td>Spanish</td>
+    <td>Español</td>
+    <td>es</td>
+  </tr>
+  <tr>
+    <td><b>5</b></td>
+    <td>Finnish</td>
+    <td>Suomi</td>
+    <td>fi</td>
+  </tr>
+  <tr>
+    <td><b>6</b></td>
+    <td>German</td>
+    <td>Deutsch</td>
+    <td>de</td>
+  </tr>
+  <tr>
+    <td><b>7</b></td>
+    <td>Italian</td>
+    <td>Italiano</td>
+    <td>it</td>
+  </tr>
+  <tr>
+    <td><b>8</b></td>
+    <td>Bulgarian</td>
+    <td>Български</td>
+    <td>bg</td>
+  </tr>
+  <tr>
+    <td><b>9</b></td>
+    <td>Croatian</td>
+    <td>Hrvatski</td>
+    <td>hr</td>
+  </tr>
+  <tr>
+    <td><b>10</b></td>
+    <td>Hungarian</td>
+    <td>Magyar</td>
+    <td>hu</td>
+  </tr>
+  <tr>
+    <td><b>11</b></td>
+    <td>Serbian</td>
+    <td>Српски</td>
+    <td>sr</td>
+  </tr>
+  <tr>
+    <td><b>12</b></td>
+    <td>Portuguese</td>
+    <td>Português</td>
+    <td>pt</td>
+  </tr>
+  <tr>
+    <td><b>14</b></td>
+    <td>Greek</td>
+    <td>Ελληνικά</td>
+    <td>el</td>
+  </tr>
+  <tr>
+    <td><b>15</b></td>
+    <td>Polish</td>
+    <td>Polski</td>
+    <td>pl</td>
+  </tr>
+  <tr>
+    <td><b>16</b></td>
+    <td>French</td>
+    <td>Français</td>
+    <td>fr</td>
+  </tr>
+  <tr>
+    <td><b>17</b></td>
+    <td>Korean</td>
+    <td>한국어</td>
+    <td>ko</td>
+  </tr>
+  <tr>
+    <td><b>18</b></td>
+    <td>Chinese</td>
+    <td>汉语</td>
+    <td>zh</td>
+  </tr>
+  <tr>
+    <td><b>19</b></td>
+    <td>Lithuanian</td>
+    <td>Lietuvių</td>
+    <td>lt</td>
+  </tr>
+  <tr>
+    <td><b>20</b></td>
+    <td>Japanese</td>
+    <td>日本語</td>
+    <td>ja</td>
+  </tr>
+  <tr>
+    <td><b>21</b></td>
+    <td>Czech</td>
+    <td>Čeština</td>
+    <td>cs</td>
+  </tr>
+  <tr>
+    <td><b>22</b></td>
+    <td>Estonian</td>
+    <td>Eesti</td>
+    <td>et</td>
+  </tr>
+  <tr>
+    <td><b>50</b></td>
+    <td>Tatar</td>
+    <td>Татарча</td>
+    <td>tt</td>
+  </tr>
+  <tr>
+    <td><b>51</b></td>
+    <td>Bashkir</td>
+    <td>Башҡортса</td>
+    <td>ba</td>
+  </tr>
+  <tr>
+    <td><b>52</b></td>
+    <td>Chuvash</td>
+    <td>Чăвашла</td>
+    <td>cv</td>
+  </tr>
+  <tr>
+    <td><b>54</b></td>
+    <td>Romanian</td>
+    <td>Română</td>
+    <td>ro</td>
+  </tr>
+  <tr>
+    <td><b>55</b></td>
+    <td>Norwegian</td>
+    <td>Norsk</td>
+    <td>no</td>
+  </tr>
+  <tr>
+    <td><b>56</b></td>
+    <td>Latvian</td>
+    <td>Latviešu</td>
+    <td>lv</td>
+  </tr>
+  <tr>
+    <td><b>57</b></td>
+    <td>Azerbaijani</td>
+    <td>Azərbaycan dili</td>
+    <td>az</td>
+  </tr>
+  <tr>
+    <td><b>58</b></td>
+    <td>Armenian</td>
+    <td>Հայերեն</td>
+    <td>hy</td>
+  </tr>
+  <tr>
+    <td><b>59</b></td>
+    <td>Albanian</td>
+    <td>Shqip</td>
+    <td>sq</td>
+  </tr>
+  <tr>
+    <td><b>60</b></td>
+    <td>Swedish</td>
+    <td>Svenska</td>
+    <td>sv</td>
+  </tr>
+  <tr>
+    <td><b>61</b></td>
+    <td>Dutch</td>
+    <td>Nederlands</td>
+    <td>nl</td>
+  </tr>
+  <tr>
+    <td><b>62</b></td>
+    <td>Turkmen</td>
+    <td>Türkmen</td>
+    <td>tk</td>
+  </tr>
+  <tr>
+    <td><b>63</b></td>
+    <td>Georgian</td>
+    <td>ქართული</td>
+    <td>ka</td>
+  </tr>
+  <tr>
+    <td><b>64</b></td>
+    <td>Danish</td>
+    <td>Dansk</td>
+    <td>da</td>
+  </tr>
+  <tr>
+    <td><b>65</b></td>
+    <td>Uzbek</td>
+    <td>O‘zbek</td>
+    <td>uz</td>
+  </tr>
+  <tr>
+    <td><b>66</b></td>
+    <td>Moldavian</td>
+    <td>Moldovenească</td>
+    <td>mo</td>
+  </tr>
+  <tr>
+    <td><b>68</b></td>
+    <td>Thai</td>
+    <td>ภาษาไทย</td>
+    <td>th</td>
+  </tr>
+  <tr>
+    <td><b>69</b></td>
+    <td>Indonesian</td>
+    <td>Bahasa Indonesia</td>
+    <td>id</td>
+  </tr>
+  <tr>
+    <td><b>70</b></td>
+    <td>Tajik</td>
+    <td>Тоҷикӣ</td>
+    <td>tg</td>
+  </tr>
+  <tr>
+    <td><b>71</b></td>
+    <td>Slovenian</td>
+    <td>Slovenščina</td>
+    <td>sl</td>
+  </tr>
+  <tr>
+    <td><b>72</b></td>
+    <td>Bosnian</td>
+    <td>Bosanski</td>
+    <td>bs</td>
+  </tr>
+  <tr>
+    <td><b>73</b></td>
+    <td>Brazilian Portuguese</td>
+    <td>Português brasileiro</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><b>74</b></td>
+    <td>Persian</td>
+    <td>فارسی</td>
+    <td>fa</td>
+  </tr>
+  <tr>
+    <td><b>75</b></td>
+    <td>Vietnamese</td>
+    <td>Tiếng Việt</td>
+    <td>vi</td>
+  </tr>
+  <tr>
+    <td><b>76</b></td>
+    <td>Hindi</td>
+    <td>हिन्दी</td>
+    <td>hi</td>
+  </tr>
+  <tr>
+    <td><b>77</b></td>
+    <td>Singhalese </td>
+    <td>සිංහල</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><b>78</b></td>
+    <td>Bengali</td>
+    <td>বাংলা</td>
+    <td>bn</td>
+  </tr>
+  <tr>
+    <td><b>79</b></td>
+    <td>Tagalog</td>
+    <td>Tagalog</td>
+    <td>tl</td>
+  </tr>
+  <tr>
+    <td><b>80</b></td>
+    <td>Mongolian</td>
+    <td>Монгол</td>
+    <td>mn</td>
+  </tr>
+  <tr>
+    <td><b>81</b></td>
+    <td>Burmese</td>
+    <td>ဗမာစာ</td>
+    <td>my</td>
+  </tr>
+  <tr>
+    <td><b>82</b></td>
+    <td>Turkish</td>
+    <td>Türkçe</td>
+    <td>tr</td>
+  </tr>
+  <tr>
+    <td><b>83</b></td>
+    <td>Nepali</td>
+    <td>नेपाली</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><b>85</b></td>
+    <td>Urdu</td>
+    <td>اردو</td>
+    <td>ur</td>
+  </tr>
+  <tr>
+    <td><b>87</b></td>
+    <td>Kirghiz</td>
+    <td>Кыргыз тили</td>
+    <td>ky</td>
+  </tr>
+  <tr>
+    <td><b>90</b></td>
+    <td>Punjabi (western)</td>
+    <td>پنجابی</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><b>91</b></td>
+    <td>Ossetian</td>
+    <td>Ирон</td>
+    <td>os</td>
+  </tr>
+  <tr>
+    <td><b>94</b></td>
+    <td>Kannada</td>
+    <td>ಕನ್ನಡ</td>
+    <td>kn</td>
+  </tr>
+  <tr>
+    <td><b>95</b></td>
+    <td>Swahili</td>
+    <td>Kiswahili</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><b>97</b></td>
+    <td>Kazakh</td>
+    <td>Қазақша</td>
+    <td>kk</td>
+  </tr>
+  <tr>
+    <td><b>98</b></td>
+    <td>Arabic</td>
+    <td>العربية</td>
+    <td>ar</td>
+  </tr>
+  <tr>
+    <td><b>99</b></td>
+    <td>Hebrew</td>
+    <td>עברית</td>
+    <td>he</td>
+  </tr>
+  <tr>
+    <td><b>100</b></<td>imperial</td>
+    <td>Дореволюцiонный</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><b>101</b></td>
+    <td>Erzya</td>
+    <td>Эрзянь кель</td>
+    <td>myv</td>
+  </tr>
+  <tr>
+    <td><b>102</b></td>
+    <td>Kabardian</td>
+    <td>Адыгэбзэ</td>
+    <td>kbd</td>
+  </tr>
+  <tr>
+    <td><b>105</b></td>
+    <td>Yakut</td>
+    <td>Саха тыла</td>
+    <td>sah</td>
+  </tr>
+  <tr>
+    <td><b>106</b></td>
+    <td>Adyghe</td>
+    <td>Адыгабзэ</td>
+    <td>ady</td>
+  </tr>
+  <tr>
+    <td><b>107</b></td>
+    <td>Udmurt</td>
+    <td>Удмурт</td>
+    <td>udm</td>
+  </tr>
+  <tr>
+    <td><b>108</b></td>
+    <td>Mari</td>
+    <td>Марий йылме</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><b>110</b></td>
+    <td>Ingush</td>
+    <td>ГIалгIай мотт</td>
+    <td>inh</td>
+  </tr>
+  <tr>
+    <td><b>111</b></td>
+    <td>Karachay-Balkar</td>
+    <td>Къарачай-малкъар тил</td>
+    <td>krc</td>
+  </tr>
+  <tr>
+    <td><b>114</b></td>
+    <td>Belarusian</td>
+    <td>Беларуская</td>
+    <td>be</td>
+  </tr>
+  <tr>
+    <td><b>118</b></td>
+    <td>Lezgian</td>
+    <td>Лезги чІал</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><b>119</b></td>
+    <td>Taiwanese</td>
+    <td>臺灣話</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><b>121</b></td>
+    <td>Abaza</td>
+    <td>Абаза Бызшва</td>
+    <td>abq</td>
+  </tr>
+  <tr>
+    <td><b>298</b></td>
+    <td>Rusyn</td>
+    <td>Русиньскый</td>
+    <td>rue</td>
+  </tr>
+  <tr>
+    <td><b>344</b></td>
+    <td>Tuva</td>
+    <td>Тыва дыл</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><b>357</b></td>
+    <td>Kalmyk-Oirat</td>
+    <td>Хальмг келн</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><b>555</b></td>
+    <td>Esperanto</td>
+    <td>Esperanto</td>
+    <td>eo</td>
+  </tr>
+  <tr>
+    <td><b>777</b></td>
+    <td>Soviet</td>
+    <td>Советский</td>
+    <td></td>
+  </tr>
+</table>
+
+**Note:** the "locale" column has been parsed from the [IANA registry](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) and may not always match [intl-messageformat](https://github.com/yahoo/intl-messageformat/tree/master/dist/locale-data) locale.
