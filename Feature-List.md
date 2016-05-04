@@ -1,21 +1,26 @@
 ## Common
 
-- External links work directly without redirecting via `away.php`
+- Open external links directly, without a redirect
 
 ## Messages and posts
 
-- Darker background color of unread and selected messages for better visibility
-- No previews for pages when sending links in messages and posts
+- Darker background color of unread and selected messages
+- Don't add previews for links to webpages
 
 ## Side menu
 
-- Left menu is fixed on the page and doesn't scroll out of view
-- Current time under the menu
+- Fix menu on the page so it doesn't scroll out of view
+- Show current time under the menu
 
 ## Friends
 
-- "People you might know" block is hidden
+- Hide "People you might know"
+- Open "Friends online" by default
 
 ## Photos
 
 - Remove the huge Like button on photos
+
+## Videos
+
+- Open "My videos" by default
