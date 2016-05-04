@@ -1,0 +1,81 @@
+- **0** - Russian - Русский
+- **1** - Ukrainian - Українська
+- **2** - Belarusian (Tarashkevitsa) - Беларуская (тарашкевiца)
+- **3** - English - English
+- **4** - Spanish - Español
+- **5** - Finnish - Suomi
+- **6** - German - Deutsch
+- **7** - Italian - Italiano
+- **8** - Bulgarian - Български
+- **9** - Croatian - Hrvatski
+- **10** - Hungarian - Magyar
+- **11** - Serbian - Српски
+- **12** - Portuguese - Português
+- **14** - Greek - Ελληνικά
+- **15** - Polish - Polski
+- **16** - French - Français
+- **17** - Korean - 한국어
+- **18** - Chinese - 汉语
+- **19** - Lithuanian - Lietuvių
+- **20** - Japanese - 日本語
+- **21** - Czech - Čeština
+- **22** - Estonian - Eesti
+- **50** - Tatar - Татарча
+- **51** - Bashkir - Башҡортса
+- **52** - Chuvash - Чăвашла
+- **54** - Romanian - Română
+- **55** - Norwegian - Norsk
+- **56** - Latvian - Latviešu
+- **57** - Azerbaijani - Azərbaycan dili
+- **58** - Armenian - Հայերեն
+- **59** - Albanian - Shqip
+- **60** - Swedish - Svenska
+- **61** - Dutch - Nederlands
+- **62** - Turkmen - Türkmen
+- **63** - Georgian - ქართული
+- **64** - Danish - Dansk
+- **65** - Uzbek - O‘zbek
+- **66** - Moldavian - Moldovenească
+- **68** - Thai - ภาษาไทย
+- **69** - Indonesian - Bahasa Indonesia
+- **70** - Tajik - Тоҷикӣ
+- **71** - Slovenian - Slovenščina
+- **72** - Bosnian - Bosanski
+- **73** - Brazilian Portuguese - Português brasileiro
+- **74** - Persian - فارسی
+- **75** - Vietnamese - Tiếng Việt
+- **76** - Hindi - हिन्दी
+- **77** - Singhalese  - සිංහල
+- **78** - Bengali - বাংলা
+- **79** - Tagalog - Tagalog
+- **80** - Mongolian - Монгол
+- **81** - Burmese - ဗမာစာ
+- **82** - Turkish - Türkçe
+- **83** - Nepali - नेपाली
+- **85** - Urdu - اردو
+- **87** - Kirghiz - Кыргыз тили
+- **90** - Punjabi (western) - پنجابی
+- **91** - Ossetian - Ирон
+- **94** - Kannada - ಕನ್ನಡ
+- **95** - Swahili - Kiswahili
+- **97** - Kazakh - Қазақша
+- **98** - Arabic - العربية
+- **99** - Hebrew - עברית
+- **100** - imperial - Дореволюцiонный
+- **101** - Erzya - Эрзянь кель
+- **102** - Kabardian - Адыгэбзэ
+- **105** - Yakut - Саха тыла
+- **106** - Adyghe - Адыгабзэ
+- **107** - Udmurt - Удмурт
+- **108** - Mari - Марий йылме
+- **110** - Ingush - ГIалгIай мотт
+- **111** - Karachay-Balkar - Къарачай-малкъар тил
+- **114** - Belarusian - Беларуская
+- **118** - Lezgian - Лезги чІал
+- **119** - Taiwanese - 臺灣話
+- **121** - Abaza - Абаза Бызшва
+- **298** - Rusyn - Русиньскый
+- **344** - Tuva - Тыва дыл
+- **357** - Kalmyk-Oirat - Хальмг келн
+- **555** - Esperanto - Esperanto
+- **777** - Soviet - Советский
