@@ -29,4 +29,5 @@
 ***
 
 
-Suggest and discuss new features in the [VK community](https://new.vk.com/vkx_community). Already planned features nac be found in [GitHub issues](https://github.com/vk-x/vk-x/issues).
+Suggest and discuss new features in the [VK community](https://new.vk.com/vkx_community).  
+Already planned features can be found in [GitHub issues](https://github.com/vk-x/vk-x/issues).
