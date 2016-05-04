@@ -1,0 +1,1 @@
+[Список функций](Список-функций) / [Feature list](Feature-List)
